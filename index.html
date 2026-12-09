@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AUTO-PRESTIGE : découvrez une sélection de véhicules haut de gamme. Contactez-nous pour connaître les disponibilités et les prix.">
+  <title>AUTO-PRESTIGE | L'élégance automobile</title>
+  <link rel="stylesheet" href="ap.css">
+</head>
+
+<body>
+
+  <header class="entete">
+    <div class="conteneur barre-navigation">
+      <a href="#" class="logo">AUTO<span>PRESTIGE</span></a>
+
+      <nav class="navigation">
+        <a href="#accueil">Accueil</a>
+        <a href="#catalogue-section">Nos véhicules</a>
+        <a href="#apropos">À propos</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="contact-haut"
+         href="https://wa.me/225703488135"
+         target="_blank" rel="noopener">
+        Nous contacter
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="conteneur hero-contenu">
+        <p class="surtitre">L'EXCELLENCE AUTOMOBILE</p>
+
+        <h1>Le prestige a<br>trouvé son <span>adresse.</span></h1>
+
+        <p class="hero-description">
+          Découvrez une sélection de véhicules qui allient élégance,
+          puissance et confort. Votre prochaine voiture vous attend.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#catalogue-section" class="bouton bouton-or">
+            Découvrir nos véhicules
+          </a>
+
+          <a href="https://wa.me/225703488135"
+             target="_blank" rel="noopener"
+             class="bouton bouton-contour">
+            Nous contacter
+          </a>
+        </div>
+
+        <div class="hero-infos">
+          <div>
+            <strong>20+</strong>
+            <span>Modèles présentés</span>
+          </div>
+          <div>
+            <strong>Premium</strong>
+            <span>Sélection automobile</span>
+          </div>
+          <div>
+            <strong>24/7</strong>
+            <span>Contact WhatsApp</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="catalogue-section" id="catalogue-section">
+      <div class="conteneur">
+        <div class="titre-section">
+          <p class="surtitre">NOTRE SÉLECTION</p>
+          <h2>Découvrez nos <span>véhicules</span></h2>
+          <p>
+            Des modèles soigneusement sélectionnés pour répondre
+            à vos envies et à vos exigences.
+          </p>
+        </div>
+
+        <div class="recherche-zone">
+          <label for="recherche">Rechercher un véhicule</label>
+          <input
+            type="search"
+            id="recherche"
+            placeholder="Exemple : Mercedes, BMW, Toyota..."
+            autocomplete="off"
+          >
+        </div>
+
+        <p class="nombre-resultats" id="nombre-resultats"></p>
+
+        <div id="catalogue" class="catalogue"></div>
+
+        <p id="aucun-resultat" class="aucun-resultat" hidden>
+          Aucun véhicule ne correspond à votre recherche.
+        </p>
+      </div>
+    </section>
+
+    <section class="apropos" id="apropos">
+      <div class="conteneur apropos-contenu">
+        <div>
+          <p class="surtitre">AUTO-PRESTIGE</p>
+          <h2>Le choix du <span>prestige.</span></h2>
+        </div>
+
+        <p>
+          AUTO-PRESTIGE vous présente une sélection de véhicules
+          de différentes marques. Notre objectif est de vous
+          accompagner dans votre recherche automobile avec
+          sérieux et disponibilité.
+        </p>
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="conteneur contact-contenu">
+        <p class="surtitre">PARLONS DE VOTRE PROJET</p>
+        <h2>Votre prochaine voiture<br><span>commence ici.</span></h2>
+        <p>
+          Une question sur un véhicule ou son prix exact ?
+          Contactez AUTO-PRESTIGE.
+        </p>
+
+        <div class="contact-actions">
+          <a href="https://wa.me/225703488135"
+             target="_blank" rel="noopener"
+             class="bouton bouton-or">
+            Écrire sur WhatsApp
+          </a>
+
+          <a href="mailto:siakadiakite422@gmail.com"
+             class="bouton bouton-contour">
+            Envoyer un e-mail
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pied-page">
+    <div class="conteneur pied-contenu">
+      <a href="#accueil" class="logo">AUTO<span>PRESTIGE</span></a>
+
+      <p>L'élégance automobile, tout simplement.</p>
+
+      <div class="pied-coordonnees">
+        <a href="https://wa.me/225703488135"
+           target="_blank" rel="noopener">
+          WhatsApp : 07 03 48 81 35
+        </a>
+        <a href="https://mail.google.com/mail/?view=cm&fs=1&to=siakadiakite422@gmail.com"Target="_blank">
+          siakadiakite422@gmail.com
+        </a>
+      </div>
+
+      <p class="copyright">
+        © <span id="annee"></span> AUTO-PRESTIGE. Tous droits réservés.
+      </p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
